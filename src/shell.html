@@ -1,0 +1,141 @@
+<div id="canvas-container"></div>
+
+  <div id="hud">
+    <div class="top-bar interactive">
+      <div class="title-area">
+        <div class="meta-tags">
+          <span class="tag-blue">GLOBAL SUMMIT EDITION · 3D PROCESS FILM</span>
+          <span>MBA Research · Khushbu Tripathi · ITM Skills University (Nov 2026)</span>
+        </div>
+        <div class="main-title">
+          FROM RED BAG TO RESOURCE: <span>AI-Optimized Hospital Plastic Waste Circularity</span>
+        </div>
+      </div>
+
+      <div class="top-controls">
+        <div class="seg-box">
+          <button id="btn-10s" class="btn">10s Preview</button>
+          <button id="btn-60s" class="btn active">3 min Complete Process Film</button>
+        </div>
+        <button id="btn-autocam" class="btn btn-pill on">● Auto Cam: ON</button>
+        <button id="btn-data" class="btn btn-pill">📊 Paper Model Data</button>
+        <button id="btn-export-mp4" class="btn btn-export-mp4">⏵ Render full MP4</button>
+      </div>
+    </div>
+
+    <div class="middle-area">
+      <div class="glass left-card interactive">
+        <div id="st-title" class="stage-kicker">01 - AI-Monitored Hospital Waste Generation</div>
+        <div id="st-sub" class="stage-sub">3,000-Bed Hub / Tertiary Wards · BMW Rules 2016</div>
+        <p id="st-desc" class="stage-desc">
+          Ward &amp; OT staff walk corridors, generate clean packaging and contaminated consumables, and toss distinct plastic items into colour-coded bins while AI edge sensors log stream ratios.
+        </p>
+        <div id="st-kv" class="kv-table"></div>
+        <div id="st-note" class="safety-note">
+          AI Edge Policy: Clean packaging is separated at source; infectious red plastics follow strict thermal containment.
+        </div>
+        <div id="st-outputs" class="output-grid" style="display:none;">
+          <div class="out-item">1. Chairs &amp; Seating (PP)</div>
+          <div class="out-item">2. Tables &amp; Tabletops (HDPE/PP)</div>
+          <div class="out-item">3. Vases &amp; Planters (PP/HDPE)</div>
+          <div class="out-item">4. Outdoor Benches (HDPE/PP)</div>
+          <div class="out-item">5. Utility Bins &amp; Crates (PP/HDPE)</div>
+          <div class="out-item">6. Pallets &amp; Boards (HDPE/PP)</div>
+          <div class="out-item">7. Polyester Fibre (PET)</div>
+          <div class="out-item">8. Non-Food Packaging (compatible grades)</div>
+        </div>
+      </div>
+
+      <div class="right-stack">
+        <div class="glass legend-box interactive">
+          <div class="box-header">
+            <span>AI &amp; Material Streams</span>
+            <span>Filter</span>
+          </div>
+          <div class="legend-row selected" data-filter="all">
+            <span class="dot-swatch" style="background: linear-gradient(135deg,#10b981,#22d3ee,#a855f7,#ef4444);"></span>
+            <span>All Operational Streams</span>
+          </div>
+          <div class="legend-row" data-filter="clean">
+            <span class="dot-swatch" style="background: #10b981; box-shadow: 0 0 8px #10b981;"></span>
+            <span>Clean Plastic Recovery Stream</span>
+          </div>
+          <div class="legend-row" data-filter="contaminated">
+            <span class="dot-swatch" style="background: #ef4444; box-shadow: 0 0 8px #ef4444;"></span>
+            <span>Contaminated BMW Red Stream</span>
+          </div>
+          <div class="legend-row" data-filter="ai">
+            <span class="dot-swatch" style="background: #a855f7; box-shadow: 0 0 8px #a855f7;"></span>
+            <span>AI Vision, NIR &amp; Dispatch AI</span>
+          </div>
+          <div class="legend-row" data-filter="trace">
+            <span class="dot-swatch" style="background: #22d3ee; box-shadow: 0 0 8px #22d3ee;"></span>
+            <span>QR/RFID Telemetry &amp; Pipes</span>
+          </div>
+          <div class="legend-row" data-filter="review">
+            <span class="dot-swatch" style="background: #f59e0b; box-shadow: 0 0 8px #f59e0b;"></span>
+            <span>Human Review Gate (&lt;85% Conf.)</span>
+          </div>
+        </div>
+
+        <div class="glass export-box interactive">
+          <div class="box-header">
+            <span>System Controls</span>
+            <span>v3 · AI-Enabled</span>
+          </div>
+          <button id="btn-overview" class="export-btn">🔭 Full Hub Overview Camera</button>
+          <button id="btn-export-json" class="export-btn secondary">⬇ Export AI &amp; Economic Model</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="glass bottom-bar interactive">
+      <div class="timeline-row">
+        <div class="play-group">
+          <button id="btn-play" class="play-btn" title="Play / Pause">❚❚</button>
+          <div class="frame-txt">FRAME <span id="frame-num">0001</span> / 5400</div>
+        </div>
+        <div id="stage-tabs" class="stage-tabs"></div>
+      </div>
+      <div id="scrubber" class="scrubber">
+        <div class="scrub-track">
+          <div id="scrub-fill" class="scrub-fill"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="data-modal">
+    <div class="modal-card">
+      <div class="modal-top">
+        <h2>Techno-Economic &amp; AI Circularity Model — Khushbu Tripathi (Nov 2026)</h2>
+        <button id="btn-close-modal" class="btn-pill">✕ Close</button>
+      </div>
+      <p style="font-size:12px; color:#cbd5e1; line-height:1.5;">
+        Harmonised to a <strong>22.5% plastic share</strong> (international proxy midpoint of 20–25% of total waste, 1.0 kg/occupied bed/day, discount rate 8%, 10-year horizon, annuity factor 6.7101).
+      </p>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Parameter</th>
+            <th>500 Beds (Base, 80% occ.)</th>
+            <th>1,000 Beds (Harmonised, 85% occ.)</th>
+            <th>3,000-Bed Shared Hub (Harmonised)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Plastic Generated (kg/day)</td><td>90 kg/day</td><td>191 kg/day (vs 260 source)</td><td>574 kg/day (vs 765 source)</td></tr>
+          <tr><td>Recovered Material (t/year)</td><td>4.86 t/year</td><td>23.58 t/year</td><td>68.05 t/year</td></tr>
+          <tr><td>Realised Price &amp; Avoided Disposal</td><td>₹22/kg · ₹8/kg</td><td>₹35.5/kg · ₹15/kg</td><td>₹38/kg · ₹15/kg</td></tr>
+          <tr><td>Recyclate Revenue + Disposal</td><td>₹1.07L + ₹0.39L</td><td>₹8.37L + ₹3.54L</td><td>₹25.86L + ₹10.21L</td></tr>
+          <tr><td>Labour Redeployment Credit</td><td>₹3.60 lakh/year</td><td>₹7.20 lakh/year</td><td>₹10.00 lakh/year</td></tr>
+          <tr><td>OPEX / CAPEX</td><td>₹8.48L / ₹35 lakh</td><td>₹12.40L / ₹60 lakh</td><td>₹17.16L / ₹97 lakh</td></tr>
+          <tr><td>Net Annual Benefit (with labour)</td><td style="color:#f87171;">-₹3.42 lakh/year</td><td style="color:#34d399;">+₹6.71 lakh/year</td><td style="color:#34d399;">+₹28.91 lakh/year</td></tr>
+          <tr><td>Simple Payback (with labour)</td><td style="color:#f87171;">Never (NPV -₹58.0L)</td><td>8.9 years (NPV -₹15.0L)</td><td style="color:#34d399;">3.4 years (NPV +₹97.0L)</td></tr>
+          <tr><td>Payback Excluding Labour Credit</td><td style="color:#f87171;">Never (-₹7.02L/yr)</td><td style="color:#f87171;">Never (-₹0.49L/yr)</td><td style="color:#34d399;">5.1 years (+₹18.91L/yr)</td></tr>
+          <tr><td>Operating Cost per kg Recovered</td><td>₹174 / kg</td><td>₹53 / kg</td><td>₹25 / kg</td></tr>
+          <tr><td>Net Avoided Emissions (Set B: CEA 0.727)</td><td>-0.23 to -2.59 t CO₂e/yr</td><td>+12.46 t (semi-auto) / -11.72 t (robot)</td><td>+15.13 to +18.10 t CO₂e/yr</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
